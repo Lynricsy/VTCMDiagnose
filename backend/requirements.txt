@@ -1,0 +1,20 @@
+# Core web
+Flask>=2.3.3
+flask-cors>=4.0.0
+gunicorn>=21.2.0
+
+# LLM & HTTP
+openai>=1.0.0
+requests>=2.31.0
+
+# ML/NLP (Torch CPU will be installed separately in Dockerfile)
+transformers>=4.40.0
+numpy>=1.26.0
+
+# Graph & charts
+py2neo>=2021.2.3
+pyecharts>=2.0.0
+
+# Utilities
+jinja2>=3.1.2
+rapidfuzz>=3.0.0

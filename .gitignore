@@ -1,0 +1,32 @@
+AgentLogs/
+BackendBackup/
+
+# Environment files (keep only the example file)
+.env
+.env.*
+!.env.example
+.env.advice
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/.turbo/
+frontend/.cache/
+
+# Backend dependencies and build output
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/**/*.pyd
+backend/.venv/
+backend/venv/
+backend/flask_api/config.json
+backend/ws/dist/
+backend/flask_api/dist/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+.ace-tool/

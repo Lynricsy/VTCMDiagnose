@@ -1,0 +1,33 @@
+.git
+.gitignore
+.vscode
+.DS_Store
+node_modules
+.next
+dist
+coverage
+tmp
+*.log
+# Other package managers lockfiles (project uses Bun)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+# Env files (if any)
+.env
+.env.*
+# Next.js cache subdir
+.next/cache
+# OS files
+Thumbs.db
+# Bun & Next build caches and temp files
+.cache
+.turbo
+.swc
+*.swp
+*.swo
+**/*.local
+**/*.tmp
+**/*.bak
+# lockfile backups
+bun.lock.backup
+bun.lock.old

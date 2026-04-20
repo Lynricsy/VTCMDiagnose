@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acupoint Viewer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #eef4ff;
+      color: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 36%),
+        radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.16), transparent 30%),
+        linear-gradient(160deg, #eff6ff 0%, #f8fbff 48%, #e8f1ff 100%);
+      padding: 24px;
+    }
+
+    .panel {
+      width: min(860px, 100%);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 24px;
+      box-shadow: 0 28px 80px rgba(15, 23, 42, 0.14);
+      padding: 32px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #2563eb;
+      background: rgba(37, 99, 235, 0.08);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.1;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #475569;
+    }
+
+    .grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      border-radius: 18px;
+      padding: 20px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(239, 246, 255, 0.96));
+      border: 1px solid rgba(191, 219, 254, 0.9);
+      box-shadow: 0 14px 28px rgba(37, 99, 235, 0.08);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #1e3a8a;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .note {
+      margin-top: 24px;
+      padding: 16px 18px;
+      border-left: 4px solid #2563eb;
+      border-radius: 14px;
+      background: rgba(219, 234, 254, 0.66);
+      font-size: 14px;
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="eyebrow">Acupoint Module</div>
+    <h1>Interactive Acupoint Viewer</h1>
+    <p>
+      This panel is reserved for the acupoint exploration experience used in the diagnosis flow.
+      The streamlined repository keeps the integration entry point intact and presents the module in English-only form.
+    </p>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Purpose</h2>
+        <p>Provide a dedicated visual area for acupoint-related content during the final diagnosis stage.</p>
+      </article>
+      <article class="card">
+        <h2>Integration</h2>
+        <p>The main application loads this page inside an iframe, so the diagnosis workflow remains consistent.</p>
+      </article>
+      <article class="card">
+        <h2>Scope</h2>
+        <p>This simplified page removes legacy mixed-language interface text while preserving the route and embedding behavior.</p>
+      </article>
+    </section>
+
+    <div class="note">
+      If a richer 3D viewer is required later, this page can be expanded again without changing the frontend route contract.
+    </div>
+  </main>
+</body>
+</html>

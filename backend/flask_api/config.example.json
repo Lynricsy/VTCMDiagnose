@@ -1,0 +1,19 @@
+{
+  "openai_config": {
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "api_key": ""
+  },
+  "model_config": {
+    "model_name": ""
+  },
+  "symptom_check": {
+    "low_threshold": 0.6,
+    "high_threshold": 0.9,
+    "max_concurrency": 8,
+    "retry": {
+      "max_retries": 2,
+      "base_delay": 0.5,
+      "max_delay": 4.0
+    }
+  }
+}
