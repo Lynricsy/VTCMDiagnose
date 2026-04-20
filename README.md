@@ -11,10 +11,17 @@ This project is a full-stack visual diagnosis system for Traditional Chinese Med
 
 ## Project Structure
 
+- `data/`: public de-identified sample dataset referenced in the paper.
 - `frontend/`: frontend built with Next.js 15, React 19, and TypeScript.
 - `backend/`: backend built with Flask, Neo4j, and LLM integrations.
 - `docker-compose.yml`: unified startup file for frontend, backend, and local Neo4j.
 - `.env.example`: environment variable template.
+
+## Dataset
+
+- `data/public_dataset.json` contains 160 de-identified TCM electronic medical record sample cases.
+- The file preserves the original Chinese clinical text so syndrome descriptions, symptom wording, and prescriptions remain faithful to the source records.
+- Each record includes case metadata, raw condition text, syndrome analysis, syndrome label, prescription text, and extracted clinical features.
 
 ## Quick Start
 
